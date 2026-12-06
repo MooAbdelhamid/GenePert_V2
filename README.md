@@ -1,13 +1,5 @@
 # GenePert – Machine Learning in Life Sciences
 
-**Team A3**
-
-- Syed Faraz Ahmed
-- Vu Ho Tran Anh
-- Gwendolyn Elizabeth Howes
-- Mohamed Ibrahim Mohamed
-- Nilüfer Cagla Yigit
-
 ## Project Overview
 
 This project is a modular software implementation and restructuring of **GenePert**, a machine learning approach for predicting gene expression responses to genetic perturbations.
