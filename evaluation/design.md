@@ -1,5 +1,0 @@
-# Evaluation
-
-## Inputs
-
-## Outputs

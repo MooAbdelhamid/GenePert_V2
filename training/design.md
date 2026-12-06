@@ -1,5 +1,0 @@
-# Training
-
-## Inputs
-
-## Outputs

@@ -1,18 +1,21 @@
-# Python cache
+# Large datasets
+*.h5ad
+
+# Python environments
+.venv/
+venv/
+ml_venv/
 __pycache__/
 *.py[cod]
-*$py.class
 
-# Virtual environments
-venv/
-.venv/
+# Jupyter temporary files
+.ipynb_checkpoints/
 
-# IDE
-.vscode/
-.idea/
+# macOS files
+.DS_Store
 
-# Environment variables
-.env
-
-data
-test.ipynb
+# Local datasets and pretrained embeddings
+/data
+/data/raw/
+/data/embeddings/
+/data/processed/
